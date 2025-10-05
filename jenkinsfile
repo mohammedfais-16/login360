@@ -1,0 +1,22 @@
+pipeline{
+agent any 
+stages {
+  stage('build') {
+    steps {
+      echo "login360"
+    }
+  }
+
+  stage('test') {
+    steps {
+      echo "aws June"
+    }
+  }
+
+  stage('deploy') {
+    steps {
+      echo "devOps"
+    }
+  }
+
+}
